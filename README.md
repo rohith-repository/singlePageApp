@@ -1,2 +1,3 @@
 # singlePageApp
-my info
+my info 
+this is my personal information
